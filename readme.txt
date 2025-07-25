@@ -3,9 +3,9 @@
 Contributors: eventespresso, garthkoyle, pebblo, charliespider, mohsinsr, alexkuc, knazart
 Tags: events, calendar, event, schedule, organizer
 Donate link: https://calendarplus.io
-Stable tag: 1.0.4
+Stable tag: 1.0.6
 Requires at least: 6.5
-Tested up to: 6.8
+Tested up to: 6.8.2
 Requires PHP: 7.4
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -99,6 +99,9 @@ Manual Installation:
 - Go to Plugins > Add New > Upload Plugin, select the ZIP file, and click Install Now
 - Activate the plugin
 
+Display the Calendar+ Calendar:
+To display a calendar, add the <strong>[EVENTS_CALENDAR_PLUS]</strong> shortcode on any WordPress page or post.
+
 That's it! Just configure your settings as you see fit, and you're on your way to creating events in style.
 == Screenshots ==
 
@@ -184,79 +187,90 @@ Please see the changelog for the complete list of changes in this release.
 Remember to always make a backup of your database and files before updating!
 
 == Changelog ==
-### [1.0.4] ###
+= v1.0.6 =
 
-#### Added
- - Implemented a feature to set the first day of the week
- - Add support for query parameter/url filtering Fixed
- - Add entity caching and only query events from the previous month onwards
+Changed:
 
-#### Fixed
- - Fix asset load
- - Refactored filters logic into predicates
- - Fixed styles to be calendar-domain specific
- - Rename version files and fallback to main file for version
- - Separated i18n utility logic for calendar domains
+* Update Stable and Tested up to tags
 
+= v1.0.5 =
 
-### [1.0.3] ###
+Added:
 
-#### Added
- - Implemented Settings for Week Start Day Selection
- - Add Query Params Support
+* Add Calendar Plus Version String to DOM and API Responses
+* Add Calendar Plus Support Admin Page
 
-#### Fixed
- - Add entity caching and only query events from the previous month onwards  within Calendar Plus
- - Fix Events Calendar Plus Asset Loading from Barista
+Fixed:
 
-#### Changed
- - Refactored Filters Logic into Predicates
- - Fixed Styles to Calendar-Domain Specific
- - Rename Version Files and Fallback to Main File for Version
- - Seperated i18n Utility Logic for Calendar Domains
+* Prevent Migrations From Running on New Calendar Plus Activations
 
+Changed:
 
-### [1.0.2] ###
+* Fix 'All' Filters Checkbox Filtering Issue
+* Refactor Events Calendar Plus Data Loading and Add Data Migration Management
+* CalendarPlus Data fetching with api
+* Add entity caches to Event Espresso event adapter
 
-#### Fixed
- - Allow eslint rule jsx no new object as prop
- - Fix/cp/default settings migration
- - Events Calendar Plus: Dont load Draft Events
+= v1.0.4 =
 
-#### Changed
- - Fix/line clamp issue on safari
- - fixed list style of agenda view to none
- - fixed placeholder issue in edtr and p tag issue
- - fixed events category color crash
- - Fix Collapse Filters on Narrow Screens
- - Added Admin Setting to Show Filters on Top Instead of Sidebar
+New:
 
+* Implemented a feature to set the first day of the week
+* Add support for query parameter/url filtering Fixed
+* Add entity caching and only query events from the previous month onwards
 
-### [1.0.1] ###
+Fixed:
 
-#### Added
- - Calendar Plus Event Custom Post Type
- - Add Default Dark Mode Colors
+* Fix asset load
+* Refactored filters logic into predicates
+* Fixed styles to be calendar-domain specific
+* Rename version files and fallback to main file for version
+* Separated i18n utility logic for calendar domains
 
-#### Fixed
- - Calendar Plus WordPress Fixes
- - More Calendar Plus WordPress Fixes
- - Fixed Backspace in Date Input Crashes Calendar
- - Fixed eventCategoryColors When Settings Are Not Saved
- - Fixed Dark Mode Upcoming Calendar Dates Missing
- - Fix Dark Mode Filters
- - Fix Styling Issues
- - Fix/allow eslint rule jsx no new object as prop
+= 1.0.3 =
 
-#### Changed
- - Refactor Calendar+ Asset Loading
- - Rename Plugin to Events Calendar Plus
- - added datetime id to querystring for event espresso events adapter
- - Mod/Add or Update readme Files
+New:
 
-### 1.0.0 ###
-Initial release.
+* Add setting to show filters on top of calendar
+* Reformat filters on top of calendar
+* Collapse filters on narrow screens
+* Exclude draft events from showing on the calendar
+* Make date numbers larger
+* Make past dates lighter, make future dates darker
+* Remove hover without requiring a click
+* Add dark mode default colors
+* Set Agenda view list styles to none
+
+Fixed:
+
+* Improve concurrent events to avoid overlapping
+* Fix pressing delete or backspace in the month/year box crashes calendar
+* Category colors crashing calendar when not set
+* Sidebar width causing the last column to be hidden on smaller viewports
+* Inconsistent font sizes for the filters button and search placeholder
+* Sticky toolbar is now correctly aligned
+* Fix line clamp issue in Safari
+
+= v1.0.2 =
+
+Fixed:
+
+* Bug fixes, styling fixes, default dark mode, category colour fixes, fix backspace crashing date field
+
+= v1.0.1 =
+
+* Initial release.
 
 == Upgrade Notice ==
-### 1.0.0 ###
-Initial release of the plugin.
+= v1.0.6 =
+Updated tags to indicate compatibility with latest WordPress version.
+= v1.0.5 =
+Added version string to DOM/API and a support admin page. Fixed migration issues on new activations and a crash. Improved filters checkbox, refactored data loading, added data migration management, API data fetching, and entity caching to the event adapter.
+= v1.0.4 =
+Set first day of week, added URL filtering, and entity caching. Fixed asset loading, improved filter logic, calendar-specific styles, version file handling, and separated i18n logic for calendar domains.
+= v1.0.3 =
+Filters now display atop the calendar, with improved formatting, dark mode, and responsive design. Draft events are excluded. Fixes include event overlap, crashes, color issues, sidebar width, font sizes, toolbar alignment, and Safari line clamp.
+= v1.0.2 =
+Bug fixes, styling fixes, default dark mode, category colour fixes, fix backspace crashing date field
+= v1.0.1 =
+Initial release.
