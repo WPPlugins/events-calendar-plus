@@ -3,7 +3,7 @@
 Contributors: eventespresso, garthkoyle, pebblo, charliespider, mohsinsr, alexkuc, knazart
 Tags: events, calendar, event, schedule, organizer
 Donate link: https://calendarplus.io
-Stable tag: 1.0.14
+Stable tag: 1.0.15
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
@@ -186,6 +186,11 @@ Remember to always make a backup of your database and files before updating!
 
 == Changelog ==
 
+= [1.0.15] 2026-09-15 =
+
+**Fixed**
+* Fix calendar assets not loading when another plugin registers scripts before Calendar Plus
+
 = [1.0.14] 2026-09-11 =
 
 **Added**
@@ -204,9 +209,5 @@ Remember to always make a backup of your database and files before updating!
 = [1.0.13] 2026-01-20 =
 
 * Maintenance release
-
-= [1.0.12] 2026-01-16 =
-**Fixed**
-* [Removed Eventespresso i18n Dependencies (#2075)]
 
 For all versions, please see the full [changelog](https://github.com/eventespresso/events-calendar-plus/blob/MAIN/CHANGELOG.md) in our documentation
