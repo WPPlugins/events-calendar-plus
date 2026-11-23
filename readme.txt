@@ -3,9 +3,9 @@
 Contributors: eventespresso, garthkoyle, pebblo, charliespider, mohsinsr, alexkuc, knazart
 Tags: events, calendar, event, schedule, organizer
 Donate link: https://calendarplus.io
-Stable tag: 1.0.15
+Stable tag: 1.0.16
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.1.5
 Requires PHP: 7.4
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -186,6 +186,11 @@ Remember to always make a backup of your database and files before updating!
 
 == Changelog ==
 
+= **v1.0.16** =
+**Added**
+* Show event price ranges and currency data
+* Add support for the Calendar+ List View and Grid View add-ons
+
 = [1.0.15] 2026-09-15 =
 
 **Fixed**
@@ -205,9 +210,5 @@ Remember to always make a backup of your database and files before updating!
 **Changed**
 * Debounce applying filters while the user is typing
 * Add category text color support
-
-= [1.0.13] 2026-01-20 =
-
-* Maintenance release
 
 For all versions, please see the full [changelog](https://github.com/eventespresso/events-calendar-plus/blob/MAIN/CHANGELOG.md) in our documentation
