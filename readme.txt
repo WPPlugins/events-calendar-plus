@@ -3,9 +3,9 @@
 Contributors: eventespresso, garthkoyle, pebblo, charliespider, mohsinsr, alexkuc, knazart
 Tags: events, calendar, event, schedule, organizer
 Donate link: https://calendarplus.io
-Stable tag: 1.0.16
+Stable tag: 1.0.17
 Requires at least: 6.0
-Tested up to: 7.1.5
+Tested up to: 7.2
 Requires PHP: 7.4
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -186,29 +186,18 @@ Remember to always make a backup of your database and files before updating!
 
 == Changelog ==
 
+= **v1.0.17** =
+**Fixed**
+* Fix missing scripts and styles for the List View and Grid View add-ons
+
 = **v1.0.16** =
 **Added**
 * Show event price ranges and currency data
 * Add support for the Calendar+ List View and Grid View add-ons
 
-= [1.0.15] 2026-09-15 =
+= **v1.0.15** 2026-09-15 =
 
 **Fixed**
 * Fix calendar assets not loading when another plugin registers scripts before Calendar Plus
-
-= [1.0.14] 2026-09-11 =
-
-**Added**
-* Load polyfills on WordPress versions below 6.8
-
-**Fixed**
-* Include events whose start falls within the queried date range
-* Fix Calendar Plus API pagination dropping the last page
-* Fix disabling datetime and ticket deletion when they are a linked item and the last one
-* Fix Calendar+ event timezone conversions
-
-**Changed**
-* Debounce applying filters while the user is typing
-* Add category text color support
 
 For all versions, please see the full [changelog](https://github.com/eventespresso/events-calendar-plus/blob/MAIN/CHANGELOG.md) in our documentation
